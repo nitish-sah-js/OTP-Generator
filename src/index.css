@@ -1,0 +1,72 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container */
+.container {
+  background: #fff;
+  padding: 2rem 3rem;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.15);
+  width: 350px;
+}
+
+/* Title */
+#opt-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: #333;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* OTP Display */
+#opt-display {
+  font-size: 1.6rem;
+  margin: 1rem 0;
+  color: #0077b6;
+}
+
+/* Timer */
+#otp-timer {
+  font-size: 1rem;
+  color: #ff4d4d;
+  margin-bottom: 1.5rem;
+}
+
+/* Button */
+#generate-otp-button {
+  background: #0077b6;
+  color: #fff;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+#generate-otp-button:hover {
+  background: #005f87;
+  transform: scale(1.05);
+}
+
+#generate-otp-button:active {
+  background: #003f5c;
+  transform: scale(0.98);
+}
